@@ -54,8 +54,8 @@ extension Target {
     static var truvideoSdkTargets: [Target] = [
         .binaryTarget(
             name: "TruvideoSdk",
-            url: "https://github.com/Truvideo/truvideo-sdk-ios-core/releases/download/1.2.2-RC.2/TruvideoSdk.xcframework.zip",
-            checksum: "df042bc43f4a966524d7b4225c8aa21dd2facabc7a9c490ec08b9ea169ea1d35"
+            url: "https://github.com/Truvideo/truvideo-sdk-ios-core/releases/download/1.1.0-RC.1/TruvideoSdk.xcframework.zip",
+            checksum: "fdba19c43e959c6d7510e1daa741977f126b5a74e2daa39d13c9f36bd549f291"
         ),
         .target(
             name: "TruvideoSdkTarget",
@@ -71,8 +71,8 @@ extension Target {
     static var truvideoSdkCameraTargets: [Target] = [
         .binaryTarget(
             name: "TruvideoSdkCamera",
-            url: "https://github.com/Truvideo/truvideo-sdk-ios-core/releases/download/1.2.2-RC.2/TruvideoSdkCamera.xcframework.zip",
-            checksum: "41ebfcb530d1ed3ef1088d399d3b1ee355f29e756a27912080551123ad141f0e"
+            url: "https://github.com/Truvideo/truvideo-sdk-ios-core/releases/download/1.1.0-RC.1/TruvideoSdkCamera.xcframework.zip",
+            checksum: "8b5e87fc9db4795f8d333f07269822fec1d85e8fa2bbc0a069d30b2e272106a3"
         ),
         .target(
             name: "TruvideoSdkCameraTarget",
@@ -88,8 +88,8 @@ extension Target {
     static var truvideoSdkImageTargets: [Target] = [
         .binaryTarget(
             name: "TruvideoSdkImage",
-            url: "https://github.com/Truvideo/truvideo-sdk-ios-core/releases/download/1.2.2-RC.2/TruvideoSdkImage.xcframework.zip",
-            checksum: "71ad952ed58e2f61b09c72bf79d038073631c6e16a9e8a1c4de2f59cdbe65aab"
+            url: "https://github.com/Truvideo/truvideo-sdk-ios-core/releases/download/1.1.0-RC.1/TruvideoSdkImage.xcframework.zip",
+            checksum: "e9e060ccd0bfc4a24e224d77b9e081f9355f7c140d6dced86b1613d348765588"
         ),
         .target(
             name: "TruvideoSdkImageTarget",
@@ -103,8 +103,8 @@ extension Target {
     static var truvideoSdkMediaTargets: [Target] = [
         .binaryTarget(
             name: "TruvideoSdkMedia",
-            url: "https://github.com/Truvideo/truvideo-sdk-ios-core/releases/download/1.2.2-RC.2/TruvideoSdkMedia.xcframework.zip",
-            checksum: "008f42c7b2f91a83a0525d6c56ca5387b78446c41a9e6e4b0a47923c134fe044"
+            url: "https://github.com/Truvideo/truvideo-sdk-ios-core/releases/download/1.1.0-RC.1/TruvideoSdkMedia.xcframework.zip",
+            checksum: "f96a69dc361dc7ced4275b97f156ef196a3cc57ff73878149e1898243346cb51"
         ),
         .target(
             name: "TruvideoSdkMediaTarget",
@@ -119,8 +119,8 @@ extension Target {
     static var truvideoSdkVideoTargets: [Target] = [
         .binaryTarget(
             name: "TruvideoSdkVideo",
-            url: "https://github.com/Truvideo/truvideo-sdk-ios-core/releases/download/1.2.2-RC.2/TruvideoSdkVideo.xcframework.zip",
-            checksum: "f68044fbd0b54938b924e307bcdfafd450ca2eddf60d44e727ffd2917082dd2c"
+            url: "https://github.com/Truvideo/truvideo-sdk-ios-core/releases/download/1.1.0-RC.1/TruvideoSdkVideo.xcframework.zip",
+            checksum: "ade68e016c5c62bc52dbce0816393eb926898ecb46f8458991de722d431c78e6"
         ),
         .target(
             name: "TruvideoSdkVideoTarget",
@@ -135,8 +135,8 @@ extension Target {
     static var truVideoMediaProcessingTargets: [Target] = [
         .binaryTarget(
             name: "TruVideoMediaProcessing",
-            url: "https://github.com/Truvideo/truvideo-sdk-ios-core/releases/download/1.2.2-RC.2/TruVideoMediaProcessing.xcframework.zip",
-            checksum: "dc30c607dfb161b1415e2e41d19e5a765fab22b6ea5dbf0061f7336324c91a4f"
+            url: "https://github.com/Truvideo/truvideo-sdk-ios-core/releases/download/1.1.0-RC.1/TruVideoMediaProcessing.xcframework.zip",
+            checksum: "b2809ff673dffb0f5ff5086a110896bb7d4444fd94b4692a60939f3f48014a1e"
         ),
         .target(
             name: "TruVideoMediaProcessingTarget",
@@ -153,8 +153,8 @@ extension Target {
     static var truVideoMediaUploadTargets: [Target] = [
         .binaryTarget(
             name: "TruVideoMediaUpload",
-            url: "https://github.com/Truvideo/truvideo-sdk-ios-core/releases/download/1.2.2-RC.2/TruVideoMediaUpload.xcframework.zip",
-            checksum: "04c8a53e33aed25289201ec06754bb62a36ebdf0b7dcaf425b3c10d190f128c0"
+            url: "https://github.com/Truvideo/truvideo-sdk-ios-core/releases/download/1.1.0-RC.1/TruVideoMediaUpload.xcframework.zip",
+            checksum: "c8c910ff35166516adc8397118e9336390ab59aba16a742de18850c0a5f177fa"
         ),
         .target(
             name: "TruVideoMediaUploadTarget",
